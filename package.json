@@ -1,0 +1,13 @@
+{
+  "name": "textbook-marketplace",
+  "version": "1.0.0",
+  "description": "ASU Campus Textbook Marketplace",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "setup-db": "psql -d textbook_marketplace -f server/db/schema.sql && psql -d textbook_marketplace -f server/db/seed.sql"
+  },
+  "keywords": ["textbook", "marketplace", "asu"],
+  "author": "",
+  "license": "MIT"
+}

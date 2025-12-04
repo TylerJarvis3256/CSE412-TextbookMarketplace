@@ -1,0 +1,21 @@
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+*.log
+.vscode/
+.idea/
+
+# Keep only essential documentation
+IMPORTANT_NOTES.md
+MANUAL_DATABASE_SETUP.md
+QUICK_START.md
+
+# Helper scripts
+setup-database.bat
+test-setup.bat
+start-backend.bat
+start-frontend.bat
+server/test-db-connection.js
+server/db/generate-hash.js
